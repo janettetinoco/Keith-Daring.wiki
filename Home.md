@@ -1,7 +1,9 @@
 Welcome to the Keith-Daring wiki!
 
-## MVP List
+[MVP List](https://github.com/janettetinoco/Keith-Daring/wiki/MVP-List)
 
-## Project Wireframes
+[Project Wireframes]( https://github.com/janettetinoco/Keith-Daring/wiki/Project-Wireframes)
 
-## Technologies
+[Technologies](https://github.com/janettetinoco/Keith-Daring/wiki/Technologies)
+
+
