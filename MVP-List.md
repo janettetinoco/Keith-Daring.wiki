@@ -1,12 +1,12 @@
-1. Navigating Functionality 3/1 1.5 days
-* up, down, left right direction
+1. Navigating Functionality 3/1 2 days
+* up arrow jump
 * space for speed
 
-3. Target hearts 3/2 1 day
-* will enlarge the player's heart
+2. Target hearts 3/2 1 day
+* will increase score elongating lifeline
 
-4. Target other figures 3/3 1 day
-* will reduce number of attempts
+3. Target other figures 3/3 1 day
+* will reduce score reducing lifeline
 
-2. Background Music 3/4 1 day
+Bonus: Background Music 3/4 1 day
 * mute music
